@@ -1,0 +1,11 @@
+v1
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_1.json","timestamp":1775232943204,"batchId":0}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_2.json","timestamp":1775232946205,"batchId":1}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_3.json","timestamp":1775232949207,"batchId":2}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_4.json","timestamp":1775232952208,"batchId":3}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_5.json","timestamp":1775232955214,"batchId":4}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_6.json","timestamp":1775232958220,"batchId":5}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_7.json","timestamp":1775232961225,"batchId":6}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_8.json","timestamp":1775232964231,"batchId":7}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_9.json","timestamp":1775232967237,"batchId":8}
+{"path":"file:///Users/akhmadhafidzardianto/Documents/ngoding/Praktikum/bigdata-praktikum6/stream_data/transportation/trip_10.json","timestamp":1775232970243,"batchId":9}
