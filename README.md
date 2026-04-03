@@ -1,25 +1,25 @@
-# Praktikum Big Data Technology #05
+# Praktikum Big Data 06
 
-Proyek ini adalah implementasi pipeline data streaming transportasi menggunakan **PySpark Structured Streaming**. Data trip disimulasikan secara real-time, diproses menjadi metrik analitik, ditampilkan pada dashboard **Streamlit**, dan dilengkapi modul alert untuk monitoring kondisi transportasi.
+Repository ini berisi implementasi **Praktikum Big Data 6** dengan skenario streaming data transportasi menggunakan **PySpark Structured Streaming**. Data trip di-generate secara real-time, diproses menjadi insight analitik, lalu divisualisasikan melalui dashboard.
 
-## Tech Stack
+## Teknologi
 
 - Python
 - PySpark Structured Streaming
 - Streamlit
 
-## Struktur Singkat
+## Struktur Proyek
 
-- `scripts/transportation/` - generator data trip dan job streaming
-- `analytics/` - logika analitik transportasi
-- `alerts/` - logika alert/monitoring
-- `dashboard/` - aplikasi dashboard Streamlit
-- `stream_data/` - data trip simulasi
-- `data/` - output streaming, checkpoints, dan serving layer
+- `scripts/transportation/`: generator data trip dan pipeline streaming
+- `analytics/`: modul analitik transportasi
+- `alerts/`: modul alert/monitoring
+- `dashboard/`: aplikasi dashboard Streamlit
+- `stream_data/transportation/`: sumber data trip simulasi (`trip_*.json`)
+- `data/`: checkpoint dan serving layer hasil streaming
 
-## Quick Start
+## Cara Menjalankan
 
-Jalankan komponen utama berikut (di terminal terpisah):
+Jalankan masing-masing proses di terminal terpisah:
 
 ```bash
 python scripts/transportation/trip_generator.py
@@ -32,3 +32,10 @@ spark-submit scripts/transportation/streaming_trip_layer.py
 ```bash
 streamlit run dashboard/dashboard_transportation.py
 ```
+
+## Tujuan Praktikum
+
+- Mensimulasikan aliran data transportasi secara real-time.
+- Mengolah data streaming menjadi metrik operasional.
+- Menampilkan hasil pemrosesan pada dashboard interaktif.
+- Menyediakan dasar monitoring melalui modul alert.
